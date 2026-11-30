@@ -2,27 +2,42 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EVA GAME</title>
+<meta name="description" content="EVA GAME: videogiochi per Android di oraiss.">
 <style>
-body{margin:0;background:#070a16;color:#e3ebff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;padding:48px 16px}
-main{max-width:640px;margin:0 auto}
-h1{font-size:40px;letter-spacing:.1em;color:#6fc8ff;margin:0}
-.sub{color:#f2b632;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:4px 0 32px}
-.card{border:1px solid #232b45;border-radius:12px;padding:20px;margin-bottom:16px}
-.card h2{margin:0 0 6px;font-size:20px}a{color:#6fc8ff}.muted{color:#96a3c2}
+  :root{--bg:#070a16;--panel:#0d1222;--line:#1c2438;--fg:#e6ecf5;--muted:#9aa3b8;--title:#7fd4ff;--gold:#f2b632}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--fg)}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.6}
+  main{max-width:560px;margin:0 auto;padding:48px 16px 64px}
+  h1{font-size:32px;letter-spacing:.08em;color:var(--title);margin:0}
+  .tag{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:6px 0 28px}
+  .game{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:16px}
+  .game h2{font-size:17px;margin:0 0 10px}
+  .game p{margin:0 0 10px}
+  a{color:var(--title)}
+  .contact{color:var(--muted);font-size:14px;margin-top:20px}
 </style>
 </head>
 <body>
 <main>
-<h1>EVA GAME</h1>
-<p class="sub">Videogiochi per Android di oraiss</p>
-<div class="card">
-<h2>Starlight Vanguard</h2>
-<p>Sparatutto spaziale a scorrimento orizzontale: dieci settori, boss giganti, navi, pet e gregari da collezionare.</p>
-<p><a href="https://play.google.com/store/apps/details?id=it.oraiss.starlightvanguard">Google Play</a> · <a href="starlight-vanguard/privacy.html">Privacy</a></p>
-</div>
-<p class="muted">Contatti: oraiss@gmail.com</p>
+  <h1>EVA GAME</h1>
+  <p class="tag">Videogiochi per Android di oraiss</p>
+
+  <section class="game">
+    <h2>Starlight Vanguard</h2>
+    <p>Sparatutto spaziale a scorrimento orizzontale: dieci settori, boss giganti, navi, pet e gregari da collezionare.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=it.oraiss.starlightvanguard">Google Play</a> · <a href="starlight-vanguard/privacy.html">Privacy</a></p>
+  </section>
+
+  <section class="game">
+    <h2>Aegis Nebula: Space Shooter</h2>
+    <p>Sparatutto spaziale verticale in pixel art: dieci mondi, boss giganti, pet, Sopravvivenza infinita e un finale epico.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=it.oraiss.aegisnebula">Google Play</a> · <a href="aegis-nebula/privacy.html">Privacy</a></p>
+  </section>
+
+  <p class="contact">Contatti: <a href="mailto:oraiss@gmail.com">oraiss@gmail.com</a></p>
 </main>
 </body>
 </html>
